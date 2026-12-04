@@ -7,6 +7,7 @@
  * already shows publicly. It spends no credits (pure read).
  */
 const { getState } = require('./store');
+const SEED = require('./seed.json');
 
 function resp(status, obj) {
   return {
@@ -18,10 +19,16 @@ function resp(status, obj) {
 
 exports.handler = async () => {
   let state;
+  let degraded = false;
   try {
     state = await getState();
   } catch (e) {
-    return resp(500, { error: 'Could not load stored state: ' + e.message });
+    // Store unreachable (e.g. Blobs misconfigured): serve the seed so the
+    // page still shows the fetched-since-snapshot mentions instead of
+    // breaking. Writes (the fetch function) still fail closed — no
+    // fallback there.
+    state = JSON.parse(JSON.stringify(SEED));
+    degraded = true;
   }
   return resp(200, {
     mentions: state.mentions || [],
@@ -30,5 +37,6 @@ exports.handler = async () => {
     lastFetchISO: state.lastFetchISO || '',
     baseTotal: state.baseTotal || 218,
     fetchedTotal: (state.mentions || []).length,
+    degraded,
   });
 };

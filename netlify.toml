@@ -2,3 +2,7 @@
   # Static site: index.html is served from the repo root (unchanged).
   publish = "."
   functions = "netlify/functions"
+  # Installs the root package.json deps (incl. @netlify/blobs) so the
+  # functions can require them. Netlify does NOT auto-install a
+  # package.json that lives inside the functions directory alone.
+  command = "npm install --no-audit --no-fund"

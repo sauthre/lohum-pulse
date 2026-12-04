@@ -14,21 +14,29 @@ const fs = require('fs');
 const SEED = require('./seed.json');
 
 let blobsApi = null;
+let blobsRequireError = '';
 try {
-  // Available on Netlify at deploy time (declared in package.json).
+  // Available on Netlify at deploy time (declared in the ROOT package.json
+  // — Netlify installs base-directory deps during the build; a package.json
+  // inside netlify/functions alone is NOT auto-installed, per Netlify docs).
   // Absent when running the handler locally under plain Node.
   blobsApi = require('@netlify/blobs');
 } catch (e) {
   blobsApi = null;
+  blobsRequireError = e && e.message ? String(e.message) : String(e);
 }
 
-const FILE_STORE = process.env.LOHUM_STORE_FILE || '';
+// Read per call (not at module load) so tests can switch stores mid-run.
+function fileStore() {
+  return process.env.LOHUM_STORE_FILE || '';
+}
 
 function clone(o) {
   return JSON.parse(JSON.stringify(o));
 }
 
 async function getState() {
+  const FILE_STORE = fileStore();
   if (FILE_STORE) {
     try {
       return JSON.parse(fs.readFileSync(FILE_STORE, 'utf8'));
@@ -39,7 +47,7 @@ async function getState() {
     }
   }
   if (!blobsApi) {
-    throw new Error('No blob store available (not on Netlify, no LOHUM_STORE_FILE).');
+    throw new Error('No blob store available (not on Netlify, no LOHUM_STORE_FILE). @netlify/blobs could not be loaded: ' + (blobsRequireError || 'unknown'));
   }
   const store = blobsApi.getStore('lohum-pulse');
   const raw = await store.get('state.json', { type: 'json' });
@@ -52,12 +60,13 @@ async function getState() {
 }
 
 async function saveState(state) {
+  const FILE_STORE = fileStore();
   if (FILE_STORE) {
     fs.writeFileSync(FILE_STORE, JSON.stringify(state));
     return;
   }
   if (!blobsApi) {
-    throw new Error('No blob store available (not on Netlify, no LOHUM_STORE_FILE).');
+    throw new Error('No blob store available (not on Netlify, no LOHUM_STORE_FILE). @netlify/blobs could not be loaded: ' + (blobsRequireError || 'unknown'));
   }
   const store = blobsApi.getStore('lohum-pulse');
   await store.setJSON('state.json', state);
