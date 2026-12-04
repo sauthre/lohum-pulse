@@ -1,0 +1,532 @@
+{
+ "version": 1,
+ "baseTotal": 218,
+ "quota": {
+  "sorsa": {
+   "remaining": 0,
+   "total": 100,
+   "note": "100/100 used; usage endpoint confirmed 0 left on 4 Dec 2026"
+  },
+  "envoapi": {
+   "remaining": 91,
+   "total": 100,
+   "note": "93 on 15 Nov 2026 minus 2 spent in 4 Dec test run; no balance endpoint, counted locally"
+  },
+  "searchapi": {
+   "remaining": 78,
+   "total": 100,
+   "monthly": true,
+   "note": "83 on 15 Nov 2026 minus 5 spent in 4 Dec test run; verified via /api/v1/me"
+  }
+ },
+ "lastFetch": "5 Dec 2026, ~00:03 IST (test run on the listener machine)",
+ "lastFetchISO": "2026-12-04T18:33:36.929824+00:00",
+ "mentions": [
+  {
+   "s": "linkedin",
+   "a": "Congo Mining Network",
+   "d": "",
+   "likes": 19,
+   "reposts": 1,
+   "url": "https://www.linkedin.com/posts/congo-mining-network_lohums-first-zimbabwe-lithium-dispatch-puts-activity-7505916198753296384-ivwq",
+   "t": "The company dispatched its first tranche of ore from assets in Matabeleland South Province in September. LOHUM described the delivery as the first output from its #Zimbabwe operations and the beginning of its overseas lithium-mining activities.\n\nIt has secured rights to ten spodumene-bearing blocks covering approximately 1,100 hectares. The company estimates that the properties contain between 30 million and 40 million tonnes of ore and holds an option to acquire as many as 90 neighbouring blocks.\n\n↪️ Continue Reading: https://lnkd.in/dm5d-4DA",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929824+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "African Economy Inc.",
+   "d": "",
+   "likes": 26,
+   "reposts": 2,
+   "url": "https://www.linkedin.com/posts/africaneconomyinc_indias-lohum-has-shipped-its-first-consignment-activity-7503402155022901249-4JsG",
+   "t": "India’s Lohum has shipped its first consignment of lithium ore from Zimbabwe, marking the start of its mining operations in the southern African country and making it the first Indian domestic company to produce lithium from overseas mining assets.\n\nThe sustainable critical minerals producer has secured mining rights covering 10 lithium blocks in Zimbabwe’s Matabeleland South Province. The assets span about 1,100 hectares and contain estimated deposits of between 30 million and 40 million tonnes of lithium ore.\n\nLohum estimates that the mining assets could support production equivalent to around 300,000 metric tonnes of lithium carbonate and have an estimated value of approximately $7 billion based on current prices. The company also holds an option to acquire as many as 90 additional mining blocks located adjacent to its existing concessions.\n\nRead more: https://lnkd.in/gfg6eZ_R",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929815+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "Akhand Pratap (The UP Index)",
+   "d": "",
+   "likes": 22,
+   "reposts": 2,
+   "url": "https://www.linkedin.com/posts/theupindex_theupindex-activity-7516373093238497281-4qRP",
+   "t": "Huge milestone for India’s energy security and the global climate-tech landscape!\n\nNoida-based climate-tech giant Lohum has officially made history by commencing upstream Lithium mining operations in Zimbabwe, dispatching its very first tranche of lithium ore.\n\nThis marks the first time an Indian enterprise has successfully extracted lithium from an overseas mining asset, taking a giant leap toward securing a direct critical mineral supply chain for Indias domestic Electric Vehicle (EV) ecosystem.\n\nLohum has secured mining rights to 10 spodumene-bearing lithium blocks in Zimbabwe’s Matabeleland South Province, with an option to acquire up to 90 additional adjacent blocks.\n\nThe initial blocks hold an estimated 30 million to 40 million tons of spodumene ore, valued at approximately $7 Billion in-situ. This is projected to yield 300,000 metric tons of Lithium Carbonate Equivalent (LCE) over the mine’s life.\n\nThe company is injecting $100 Million into the project over the next 2-3 years to establish local processing infrastructure and hit a targeted production capacity of 30,000 tons of lithium carbonate annually.\n\nBy setting up domestic refining loops in India and partnering with local processing laws in Zimbabwe, Lohum is building a robust, independent critical mineral highway outside of traditional dominant global monopolies.\n\nWhat makes Lohum standout is its complete lifecycle capability. Raw lithium extracted from these global assets will seamlessly feed into its massive recycling and refining plants in Noida and Greater Noida, leveraging their zero-waste, patented NEETM™ hydrometallurgical technology to achieve up to a 99% mineral recovery rate.\n\nKudos to Lohum for putting India firmly on the global upstream mining map!\n#theupindex",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929805+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 203,
+   "reposts": 24,
+   "url": "https://www.linkedin.com/posts/lohum_urbanminiurbanmining-viksitbharat-atmanirbharbharat-activity-7444712700343119872-mM0-",
+   "t": "Union Minister for Coal & Mines G Kishan Reddy visits LOHUM Facilities in Greater Noida | Advancing India’s Critical Mineral Sovereignty\n\nA Viksit Bharat is not built only on what we extract. It is built on what we produce, and what we refuse to lose. At LOHUM, we turn a diverse range of feedstock, from mineral-bearing waste streams to ores, concentrates, intermediaries, and more, into advanced materials.\n\nToday, we hosted the Hon’ble Union Minister for Coal & Mines, Shri Gangapuram Kishan Reddy, on a tour of our Research and Innovation Center, Lithium Refinery, Cobalt Refinery, Battery Recycling, and Vidyuta Cathode Active Material facilities across Greater Noida.\n\nIn his address at the LOHUM Research and Innovation Center, the Hon’ble Minister outlined the national imperative: \n\n* India’s domestic reserves will not be sufficient on their own. Securing critical mineral supply for the nation will require a phased approach. \n* In the immediate term, India can fulfill its requirements by leveraging sustainable urban mining.\n* In the medium to long term, India will expand domestic mapping & exploration, international sourcing, including government-to-government pathways, alongside rapid development of domestic recovery, refining, and downstream capabilities.\n\nHis visit reflected a larger national shift. Critical minerals are now central to India’s security, energy transition, and economic future. \n\nWe are grateful for the Hon’ble Minister’s recognition of LOHUM’s efforts and are encouraged by his call to do more. We thank the delegation from the Ministry of Mines, Govt of India, including Shri Venkat Goli, OSD, Minister of Mines; Shri Bakki Karthikeyan, IAS, PS to Minister of Mines; Shri Rishab Singh, Addl. PS to Minister of Mines; Shri Neelesh Joshi, Asst PS to Minister of Mines; Shri Kadam Sandeep Vasant, IAS, Joint Secretary, Ministry of Mines; and Shri Yashwanth Reddy, Manager, for visiting LOHUM and engaging with our team.\n\nWe remain committed to strengthening India’s critical mineral sovereignty through circularity, advanced materials, and urban mining. \n\n#CircularEconomy #CriticalMinerals #ViksitBharat #UrbanMining #ViksitBharat #AtmanirbharBharat",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929789+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "Talent Chitepo",
+   "d": "",
+   "likes": 1,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/posts/talent-chitepo-9b979a75_lohums-zimbabwe-lithium-move-signals-a-deeper-activity-7504070841647820800-e0aA",
+   "t": "LOHUM’s Zimbabwe lithium move signals a deeper India–Africa critical-minerals strategy.\n\nLOHUM has begun mining across 10 spodumene-bearing blocks in Matabeleland South covering about 1,100 hectares and is targeting about 30,000 tonnes of lithium-carbonate output annually within 2–3 years. \n\nThe assets are expected to support production of around 300,000 metric tonnes of lithium carbonate equivalent and carry an estimated value of about $7 billion at ‌current ⁠prices.\n\nThe company says the assets could support a long-duration integrated supply chain and has discussed processing capability linked to India and local value creation.\n\nI am following this development closely to ascertain :\n\nI)The designated maritime trade routes for moving  materials from  Matabeleland South to Indian ports (Mundra or JNPT),\n\nII) How will the regional infrastructure in Matabeleland South (power supply, industrial water access, and transport corridors to ports like Beira or Durban) support the scaling of 30,000 tonnes of annual output?",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929771+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "Raushan Rai",
+   "d": "",
+   "likes": 134,
+   "reposts": 2,
+   "url": "https://www.linkedin.com/posts/raushan-rai415_lohum-lithium-criticalminerals-activity-7506163966549712897-COKU",
+   "t": "India’s Lohum Ships First Lithium Ore from Zimbabwe\n\nIndia’s Lohum has shipped its first consignment of lithium ore from Zimbabwe, marking the start of its mining operations in the southern African country.\n\nLohum has secured rights to 30 lithium mining blocks in Zimbabwe’s Matabeleland and South Province, covering about 1,900 hectares.\n\nThe deposits are estimated at 30–40 million tonnes of ore and are expected to support production of around 3,00,000 metric tonnes of lithium carbonate equivalent.\n\nThe assets are estimated to have a value of about $7 billion at current prices.\n\nWhy does this matter?\n\n• First lithium ore shipment from Zimbabwe\n• Strengthens India’s access to critical minerals\n• Supports lithium production from overseas assets\n• Could contribute to India’s battery and EV ecosystem\n• Zimbabwe assets have significant estimated reserves\n\nThe bigger question is:\n\nCan overseas lithium assets help India secure a reliable supply of this critical mineral?\n\nWhat do you think?\n\n#Lohum #Lithium #CriticalMinerals #EV #Battery #Mining #Zimbabwe #India #BusinessNews",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929760+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "Pranab Kumar Swain",
+   "d": "",
+   "likes": 3,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/posts/pranab-kumar-swain-292984152_state-owned-hindustan-copper-limited-hcl-activity-7503519887005491201-OFnd",
+   "t": "State-owned Hindustan Copper Limited (HCL) and Lohum Materials Private Limited (LOHUM) signed a 20-year concessional/revenue-sharing agreement to revive and operate the dormant Gujarat Copper Plant in Jhagadia, Bharuch district.",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929749+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "Vasu Kaushal",
+   "d": "",
+   "likes": 80,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/posts/vasukaushal_lohum-newrole-chiefofstaff-activity-7503716566132453376-kF_x",
+   "t": "New role. New industry dynamics. New learning curve. And honestly, I’m pretty excited about it.\n\nI’m happy to share that I’ve joined Lohum Materials as Chief of Staff.\n\nI’m stepping into a space that is very different from what I’ve done before — metals, manufacturing, operations and the circular economy. Which also means there’s going to be a lot to learn, a lot to figure out, and hopefully, a lot to build.\n\nWhat drew me to this opportunity is the chance to work close to the business — getting into the details, solving problems, working with people on the ground, and helping turn ideas into things that actually work.\n\nI’ve always enjoyed roles where no two days look the same. This one promises exactly that.\n\nAt the outset, I would take a moment to thank everyone who has helped me professionally and personally, especially my family and friends, and most importantly my partner Shwetha who has enabled me to unlock my potential and supported my at every low and celebrated every high and small victories in this transition. \n\nLooking forward to the journey, the challenges, the people I’ll meet along the way — and, of course, the occasional “how are we going to pull this off?” moment.\n\nHere’s to a new chapter at Lohum.\n\n#Lohum #NewRole #ChiefOfStaff #Manufacturing #Operations #CircularEconomy",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929743+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "Aishwarya Chaturvedi",
+   "d": "",
+   "likes": 60,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/posts/aishwarya91_lohum-is-valued-at-4200-crores-and-rightfully-activity-7508242044528746497-YUIk",
+   "t": "LOHUM is valued at 4200+ crores, and rightfully so. Investor exit is not a random event but a well thought out math and if as a founder you can stick to your committed math for over 5-8 years, you will never ever have to work a day to justify valuations or chase funding rounds. Credibility after a successful investor exit that followed Rajat Verma was way bigger than the conviction that chased him before. \n\nBaring Private Equity Partners India made approximately INR 370 crores in 2026 of a INR 18 crore cheque in 2020. (Not Verified) That's a whooping 20x return or an 80% IRR. I'll kill for that return. \n\nI am that founder who got told by Rajat to one of his subordinates - hire him for any role, I got rejected eventually. Still reading into LOHUMs numbers to learn and make an even bigger company. \n\nEgo doesn't take you a long way, until you have ambitions to go longer.",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929727+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "Rajesh Patel",
+   "d": "",
+   "likes": 1,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/feed/update/urn:li:groupPost:14255046-7470826945308606464",
+   "t": "Lohum Cleantech has announced a phased investment of up to ₹3,000 crore to set up an integrated rare earth permanent magnet manufacturing facility in Meerut, Uttar Pradesh.\n\nThe project will be developed on a 50-acre government-allotted site and is designed to produce 2,000 tonnes per annum of rare earth magnets by 2029. It will be a fully integrated facility covering the entire value chain—from processing rare earth inputs and alloys to producing finished sintered magnets.\n\nThe plant has been approved under the Government of India’s Electronics Components Manufacturing Scheme and is expected to receive a 25% capex subsidy. It will serve key sectors such as electric vehicles, renewable energy, defence, aerospace, and electronics.\n\nOnce fully operational, the facility could meet up to 20% of India’s projected demand for rare earth magnets, supporting the country’s push to reduce dependence on imports, particularly from China, and strengthen domestic critical mineral supply chains.",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:36.929695+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 51,
+   "reposts": 2,
+   "url": "https://www.linkedin.com/posts/lohum_criticalminerals-mineralsecurity-circulareconomy-activity-7530978578142834690-epSk",
+   "t": "From shredding to refining: what India's battery waste export ban changes | LOHUM in The Indian Express\n\nOn 10 November, India prohibited exports of unsorted lithium-ion battery waste and scrap, so that the material generated in India is recycled and refined here.\n\nTo The Indian Express, LOHUM Senior Vice President, Business Operations, Chetan Jain, explained who gains: companies that extract metals, and those that run the whole process from dismantling to refining, as critical minerals stay in India for domestic value addition.\n\n\"This will help the industry to set up more refining capacities so that the complete consumption can happen within the Indian geography itself,\" he stated. \n\nWe thank The Indian Express for the coverage, and remain committed to building India's #CriticalMinerals supply chain through refining at home.\n\nRead more on The Indian Express: https://lnkd.in/g8g8tCNq\n\n#MineralSecurity #CircularEconomy #AdvancedMaterials #AtmanirbharBharat #ViksitBharat",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484797+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 40,
+   "reposts": 4,
+   "url": "https://www.linkedin.com/posts/lohum_criticalminerals-criticalminerals-energytransition-activity-7531682072332251136-HXo7",
+   "t": "CNN-News18 & Firstpost Sustainability Conclave: The Energy Edit | Solar is generating more power than ever, but more critical minerals are still needed to make that power available 24/7.\n\nOn 28th November, Tarun Singhal, Director, LOHUM, and Managing Director & CEO, LOHUM Magnets Energy Solution, will be live on CNN-News18 & Firstpost's Sustainability Conclave: \"The Solar Superpower: Can India Lead the World's Clean Energy Future?\".\n \nThe 40-minute conversation will cover what India needs to secure raw materials, build domestic technology, and close the loop on its battery supply chain.\n\nWe thank CNN-News18 and Firstpost, co-powered by Bajaj Group, for spotlighting the conversation.\n\nWe remain committed to strengthening India's #CriticalMinerals sovereignty through refining, advanced materials, and circularity.\n\nLearn more: https://lnkd.in/gP-xenbW\n\n#CriticalMinerals #EnergyTransition #SolarEnergy #AdvancedMaterials #SupplyChainResilience #ViksitBharat #AtmanirbharBharat",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484786+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 53,
+   "reposts": 3,
+   "url": "https://www.linkedin.com/posts/lohum_energystorage-viksitbharat-criticalminerals-activity-7532859875911983104-Bsz9",
+   "t": "CNN-News18 & Firstpost Sustainability Conclave: The Energy Edit | India's clean energy supply chain needs policy that integrates the value chain, then capital, then buyers willing to commit.\n\nAt 'The Energy Edit' in New Delhi, Tarun Singhal Director, LOHUM, and Managing Director & CEO, LOHUM Magnets Energy Solution, alongside Rishabh Dev Bajaj Founder & CEO, Volt Energy, spoke on \"The Solar Superpower: Can India Lead the World's Clean Energy Future?\", moderated by Kritsween Walia, CNN-News18, and anchored by Griha Atul, Firstpost.\n\nWhat the panel highlighted:\n\n- India is already a solar superpower, but 24/7 solar power depends on #EnergyStorage, which needs lithium, nickel, and cobalt that India still imports.\n\n- \"You can't do just one and hope everything falls in place.\" Incentives must run from critical minerals to manufacturing, with partners for know-how, and policy is evolving.\n\n- On the critical minerals already inside India's mineral-bearing wastes: recover them instead of importing again.\n\nWe thank CNN-News18, Firstpost and Bajaj Group for a conclave full of insightful conversations needed for #ViksitBharat.\n\nLOHUM builds several links of that chain in India, from refining to advanced materials and recovery.\n\nWatch the panel above, and the full conclave on Firstpost (YouTube): https://lnkd.in/gHAaRF6i\n\n#CriticalMinerals #EnergyTransition #SupplyChainResilience #CircularEconomy #AtmanirbharBharat",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484775+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 30,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/posts/lohum_globaltechnologysummit-indiaeu-criticalminerals-activity-7533494931886321664-rOK6",
+   "t": "LOHUM at the Global Technology Summit 2026 | India–EU Trade and Technology Council: Delivering on the Promise\n\nThe India–EU Trade and Technology Council has its architecture in place, and the recently concluded Free Trade Agreement is accelerating momentum. The next step is joint technology development and commercialisation in India.\n\nLOHUM's Chief of Corporate Development, Sachin Maheshwari, will join the roundtable \"India–EU Trade and Technology Council: Delivering on the Promise\" at the 10th Global Technology Summit on 2 December at The Oberoi, New Delhi, bringing our perspective as India's largest diversified producer of sustainable critical minerals & advanced materials on taking joint technology from lab to commercial production in India.\n\nWe thank Carnegie India, alongside the Ministry of External Affairs, India, for convening this platform.\n\nJoin us at the Global Technology Summit, learn more: https://lnkd.in/gK_SHx8e\n\n#GlobalTechnologySummit #IndiaEU #CriticalMinerals #AdvancedMaterials #TradeAndTechnology #ViksitBharat",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484761+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 44,
+   "reposts": 1,
+   "url": "https://www.linkedin.com/posts/lohum_globaltechnologysummit-criticalminerals-mineralsecurity-activity-7533829718358556673-DD-D",
+   "t": "LOHUM at the Global Technology Summit 2026 | Activating India's Critical Minerals Partnerships\n\nSemiconductors, batteries, defence platforms, and clean-energy systems depend on a narrow set of critical minerals with highly concentrated supply chains. India has expanded its partnerships with technology-rich and resource-rich countries. The test now is turning them into supply, through financing, value-chain development, and governance that both sides can trust.\n\nOur Head of Public Affairs Pranati Kohli will speak on the panel \"Activating India's Critical Minerals Partnerships\" at the 10th Global Technology Summit on 4 December at The Oberoi, New Delhi.\n\nWith active international partnerships of our own, LOHUM represents the first Indian company to start lithium production from overseas assets in Zimbabwe, with vertically-integrated refining, advanced materials manufacturing, and circular economy in India.\n\nWe thank Carnegie India, alongside the Ministry of External Affairs, India, for convening this platform.\n\nAttending the Global Technology Summit? Join the session on 4 December.\n\nLearn more: https://lnkd.in/gK_SHx8e\n\n#GlobalTechnologySummit #CriticalMinerals #MineralSecurity #AdvancedMaterials #AtmanirbharBharat #ViksitBharat",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484750+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 17,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/posts/lohum_ciiglobalsummit-lohum-goldpartner-activity-7534140153225752576-O83r",
+   "t": "CII Global Summit on Technology, Innovation and Intellectual Property 2026 | Developing deep-tech capabilities needs domestic IP.\n\nOn 7–8 December at Hotel Le Meridien, New Delhi, LOHUM will join policymakers, industry leaders, innovators, researchers and international partners to exchange ideas and shape India's technology future.\n\nCritical minerals & advanced materials are IP-intensive from the first process step. LOHUM's technology is 100% in-house, backed by 28 granted patents.\n\nA supply chain built on licensed technology still stays a dependency, but one built on domestic #IntellectualProperty is sovereign.\n\nAttending on 7–8 December? Meet us and explore partnerships across deep tech and advanced materials!\n\n#CIIGlobalSummit #DeepTech #AdvancedMaterials #CriticalMinerals #IntellectualProperty #ViksitBharat #AtmanirbharBharat",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484743+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 76,
+   "reposts": 3,
+   "url": "https://www.linkedin.com/posts/lohum_criticalminerals-nabl-iso17025-activity-7534227125441056768-l9ER",
+   "t": "LOHUM's analytical lab earns NABL accreditation | critical minerals & advanced materials | ISO/IEC 17025:2017\n\nA critical mineral is only as credible as its material standards. In 2021, LOHUM's lab became the only one in India with NABL accreditation to test black mass, and in 2026, we are the only NABL-accredited lab in India testing critical minerals & advanced materials.\n\nFrom this November, LOHUM's analytical Laboratory is NABL-accredited under ISO/IEC 17025:2017, covering:\n\n- Lithium: carbonate, phosphate\n\n- Cobalt: metal, sulphate, carbonate, hydroxide\n\n- Nickel: metal, sulphate, carbonate\n\n- Cathode active material: NMC\n\n- Graphite, carbon black\n\n- Copper sulphate, sodium sulphate, and black mass\n\nThis is standards groundwork for India's #CriticalMinerals supply chain: materials made in India, tested in India, to an international benchmark. We thank the National Accreditation Board For Testing and Calibration Laboratories (#NABL-QCI) for the accreditation, and congratulate our Analytical Lab and R&D teams who earned it.\n\nWe remain committed to building India's critical minerals supply chain on technology excellence, quality, and internationally recognised standards.\n\nSourcing or testing critical minerals & advanced materials? Write to enquiry@lohum.com.\n\n#NABL #ISO17025 #CriticalMinerals #AdvancedMaterials #QualityAssurance #AtmanirbharBharat #ViksitBharat #LOHUM",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484723+00:00"
+  },
+  {
+   "s": "linkedin",
+   "a": "LOHUM",
+   "d": "",
+   "likes": 12,
+   "reposts": 0,
+   "url": "https://www.linkedin.com/posts/lohum_criticalreadings-catalysts-platinumgroupmetals-activity-7534576137134309376-uE1d",
+   "t": "Almost everything we use was made with a catalyst. Almost nobody can name one.\n\nA few grams of platinum group metals decide what leaves a car's exhaust. A bed of iron in an ammonia plant decides whether fertiliser gets made, and researchers estimate that around half of humanity depends on the nitrogen it produces.\n\nLOHUM's latest edition of #CriticalReadings, \"Catalysts: The Materials That Decide\", follows platinum group metals from the catalytic converter back to the reactor, and asks what it means for India to produce them at home.\n\nRead \"The Materials That Decide\" here.\n\n#Catalysts #PlatinumGroupMetals #CriticalMinerals #CriticalReadingsbyLOHUM",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:34.484686+00:00"
+  },
+  {
+   "s": "search",
+   "a": "linkedin.com",
+   "d": "",
+   "likes": null,
+   "reposts": null,
+   "url": "https://www.linkedin.com/posts/lohum_nationalcriticalmineralmission-criticalminerals-activity-7503428333397925888-jX_a",
+   "t": "LOHUM — On World EV Day 2026, LOHUM Becomes First Indian Company to Start Lithium Operations Globally LOHUM has dispatched the first tranche of ...",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:28.266578+00:00"
+  },
+  {
+   "s": "search",
+   "a": "theventurecodex.com",
+   "d": "",
+   "likes": null,
+   "reposts": null,
+   "url": "https://theventurecodex.com/companies/lohum",
+   "t": "Lohum Funding & Company Profile — ... , $24M. Sectors include Automotive, Manufacturing, and Recycling. Team includes Rajat Verma (Founder, CEO). Website: lohum.com.",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:33:08.595840+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Tracxn",
+   "d": "2026-11-28T06:48:56+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkJrNjhBYVlobVBOYnp6aVJLNEc5UWxfWi1FSGdDZkpldVZVRTdES3RZMjRSUWJlUG5jYzZLRFZHei1LOGQ5RGFLNmFXdGJUR19YYTBwalJ3ZnhmV2g1VVRNa2k4aXJSSGxDLU9kU1VSMmxPTGdodjNYSllyaHZiUkJCczZpUTh6WGt1T0R1NFJydkhHWHZ4QnFaeWxCNUQza0JFSA",
+   "t": "LOHUM - 2026 Latest Shareholding & Valuation",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546465+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Tracxn",
+   "d": "2026-11-28T06:48:56+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHNpOVA5a0RnOHJ1Y0lzbkh3R3lQNFJNVUFfZGJqSU56NWxKMnFQUWlyc2YtODlwZ3lCOFlrcVpwemsyVXpaMU1XcFJMSU9SaTBHQW1DWnJMRmNFUzFneWlEWkJycUJ5eXA2a3ZyeW9Ga3pxd0lsNjF6YzBLSVFrQVdJWnVtOW1fanlIY3RoOVlKc3FGSmp3bFBUV3dZemRVRVktQkZ4OA",
+   "t": "LOHUM - 2026 Funding Rounds & List of Investors",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546533+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Autocar Professional",
+   "d": "2026-11-19T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzFlakJpTnBGVEpMRVpNVDFvT2YybUZKWU51UVRBdktqd0d3NHVJY2dVVk5JQjdXR0dyRGFnOHp6V1B4dEpwOUJsTlV1c0RMZU9OX2hHZHg4emoyRS1OTC1UTW51VFJ3YzF4UFJDdGZjZjNLOU53ZGVKVEJwb1cwVXRXVVNWTVA4SjVDV24zM3hETWtqQjI1N9IBoAFBVV95cUxQN2VDeVFsMFVaSGxhcnlMMmZQbkxIZzVXMU9EeVlJR0VrMC0xTUEyX0hXY2VuemxfNUFWOWpoM3lLUVpZcmtScjJEX19SV0dpNEo0bXJFQ0FkeWNrb1FLZEtKemE4WnJlVWR3ZFlGaTVycDVXRG91TERsTGFaSzhNY0VXZXlnMjVfM2NkMmxnVnBiaFlEX21xaWdBZ2d4bTBX",
+   "t": "Talbros-Lohum JV Gets Apollo Tyres, MRF Product Approval",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546425+00:00"
+  },
+  {
+   "s": "news",
+   "a": "NewsBytes",
+   "d": "2026-10-28T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS0FaUm9POHFWeFVOeDZpVXBsYjMyWHhzZGVuZldZYUFBeld2UV93SDRuRHRMXzB4ZUdOWTE5bFFidEFwOUtJUklvYXNyYXZRUkI4OUlTY05QM0xwRFRCRlhla3hPa2NKZ01aZ3U1TFY0UGF6YzgxbmVxT20wVG4weE41UVVROEZJdmJxYWRJSFk3TkQzS2hORkFaRjRFZ0VLRlBUc2FLNE5JV2d5dHhDNjdJbHZURWlNeW5TLUwwbWE4Q0hu",
+   "t": "LOHUM Cleantech appoints Konstantin Novoselov to head new technology incubator",
+   "k": "Lohum Cleantech",
+   "fetched_at": "2026-12-04T18:32:34.877810+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Yahoo Finance",
+   "d": "2026-10-15T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMTBKZHJ5c2RJNENiLTZRckxtVTF2aWcxNHctb093S19jR2l1UjdJdGFwN0RaRERWaDVGeW1zXzRVMGI0YXcxSmRuemlhRk11OUc1Y2NoRUJZQVZ2Rno5Nkt1TGloUlNiWTFscTlpNEJveTJwamhYY0NVbUZweUVwZ0phNnNTMkNYSGlWS3lqSmhEY2kyWlhjTThB",
+   "t": "Lohum plans lithium refining capacity for India’s EV batteries – report",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546613+00:00"
+  },
+  {
+   "s": "news",
+   "a": "NewZimbabwe.com",
+   "d": "2026-09-24T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFA0SjdnTjgycUE0clJHVjgyVVY0NVNXR25RcnY4UlhoREw4dGtpdjdEQWRqQnVibDg4YVlzdE9zRVAtZm9GMDBuU2I4UmZjaW42eWZVNmhnYmVfT0ZVMXVCTUpkQUhkTnZEeE1qQm5mMjg1ZXI0YlBCaHV5b0g1cVVOZ1ZvSkZLSjhsYXFDdHRJQVNaTW9ZUTNyVmJZY29jVzd5OWFsMWk3aUhMSnhoWnFwRzdsTy1GYUpkMTdMbw",
+   "t": "Indian company targets 40 million tonnes of Zimbabwe lithium in $100 million push beyond China",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133372+00:00"
+  },
+  {
+   "s": "news",
+   "a": "ET Auto",
+   "d": "2026-07-29T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkp0WkVCWGNiSTFiTHhoV0tIWTBtRUJUQ1liWS1UWW9Pd1hLamFscnNEZnNzR2tpdkk0SW5oWDZMY2U3UlpQajl0bUtOUDdwcmQwR043WE4zeWE0eXNvMlg0bFdYaTNpemFWR0R4c3dXNDFlUk1fOEVNZnoxVjVzVXhIY1V0TW9YeThNX21PSlhVdDZoU2ZqNHh6WERyZjltLTd2SzZVVGRhUU53UnFOUkdzb2tLWmVia2lyT0JUc0Q2QjR5aHkzOWs2UEdJVVFHR3BOTGlBWFYzd9IB3wFBVV95cUxOeGdPNEhJczZHYnhnYkkyYmk5THRCLXBtbUFUejBzU2pJWXVWMU1KZlJ6UmgxRHRESkV0XzNuYnc3OXA0Q2RKYXNLMUJoQm1rVG5ZZUJNUENOaXdUWGRiSkY5azNkZVNHTVBXX3FYa2loYjNVM3ItcnQyam94c3d6S0JVQV9vbE1RbWZrQTJaTURDZ2FCUXF1M1NUb05HWWxfREdKX0pCRURrYk9zc3FwQUE3VjdBOHNxbnc0NGJuQVZXdXR0b3huN3ZwVjdTYi1FM3YzUklkdlYxZlJfVFBr",
+   "t": "Poonawalla fund, others invest ₹230 cr in critical mineral-focused Lohum: Ambit",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546524+00:00"
+  },
+  {
+   "s": "news",
+   "a": "ET Manufacturing",
+   "d": "2026-07-25T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVFFJU0lqY1VwV09aU18wNnd4S05wb0ZkSzZJcFc3T0JNSExRdzZodmR1Z0V5S25Bb3VhZ0xlaEZUUnlHVTluOE5iSkktQy1melRiempDdENkYnc5dVJtNDBpMTBMN0VPQ3hKOW5icXBmbjB5NlRLSGpleGhRT29vajFpc3RTUVg4NzdNVjhydzh4YzZxeHI3ZndRZHNJYjhSUUVwdk9za3hDWGlrZ0xXejJxdE9naEVmUllGcGR5S3FoM1JMdTFFakE4Z1ZmQk5oZENyLWVCb9IB3AFBVV95cUxQMHRuMVFFWEFHeDFZOFN1RUNuZ093cW5vaTN6aFg0UTZNaVBrRWIzalM5dW4xUlhlMXk2NEJsZEFYTUFYLXlFVGhaemxha2VpallYVkU1MGZaRmRHMkNOcHB3M2pvWUdIT1BORE9NdUEtSTh0QnNpODR2QWpCeldqQWs3YnIzcHVmREFiOVQ3cjgwRW9aWWhFX3Z2bDJWenBaM2Y4dm1wVXVFaTlIQkcxc3dETnQydGRpM0FiSjZuQS1iakdjVjJWNUE5b1RaU3BvOWhZS004V2kzcElz",
+   "t": "Baring PE clocks ₹370 crore partial exit from LOHUM, earns over 20x return on investment",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546437+00:00"
+  },
+  {
+   "s": "news",
+   "a": "scanx.trade",
+   "d": "2026-07-02T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPR0FoaU9sZXFVQUxMRXlrNndSS0xFNUpoOVZfbGlrdG5LeW1FeG9uMlRrSjBZWkhJbVBaTUNmMUNWVGZJWUlwMWIxbVhhMVVFU2xZeW1od1ZJRjVGVHR5MENWU3UyYk0yTHF0SGlrdE8wRHItZnphX2pYODZOeEU1SGw5VHpoNjVUSzhoT2ROdVhjS2xFSXBsekhQMHc4cUtpVVpUaTgxMVBrekYzMlpULUtNdnFoaDlzSjVTeWtlOTNUbV9oT0VOeGZBR0h0WldMYjVUdnRvUzcxamplOTFfcFRUcDd5M3dnT29GaVZSOHRXTV9ycGZ6UHZNMDg5djZWOENKaEtRMkUyZw",
+   "t": "Talbros Automotive Components forms JV for recovered Carbon Black",
+   "k": "Lohum Cleantech",
+   "fetched_at": "2026-12-04T18:32:34.877605+00:00"
+  },
+  {
+   "s": "news",
+   "a": "ET Manufacturing",
+   "d": "2026-06-07T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZVVDS3JGdVJLSXlrTUxHNDcySXhyMW80cUVGekItOGgtTzdScjdHUWF0dFpCRnlsWTlsM21KQnZKUUtBeE5JeDYyWVFfSWlRc3RSSmpWblh6RVVHR0ZtTlRDcEMxWjdsOE1aZDdfalVFNGVpRXlNbGdoNlRUU1JKSGF4UXBobHNpRnUySDdZeENGTWdNbUZySXRBeEdkSXE2M1BIamlCazdHZEdUZDgzWXVaaTBvMFp1akRCcG80MENvQTFyay14c1Y4d25nMUtTT0hxY2NFazI5SGpyZC1vRFgyZ9IB6AFBVV95cUxNdVV1RHRrd2lhckxOOUJwNUlOb2twd1RLZld6akhrcHFtTk43aERvT0RsUGgwa3dhZElWZkFUZFRfTktseWlaVlpLaDBTR08yQ3hsOHNWRGVCckVmSUUxZTI4Z09NdmNJVUtPbzlNNWlScXQzOFVRU2RQRXVYS2dOd2gyb2NvbGVSaTZPcUNGYnB4UTd6ZE9fYXpFUWpWbllsMElpeFhkZ0RiSGhKWUpxRkRzVVNYeHp0alo0OFpKeG4yMlQ3MFRuV2RWN0dCVkM1NTR5aHdJbi1tam8yTHp1YmVOYUZ4c2Ry",
+   "t": "Lohum to set up India's first rare earth magnet manufacturing plant in Meerut",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546570+00:00"
+  },
+  {
+   "s": "news",
+   "a": "scanx.trade",
+   "d": "2026-05-29T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSzVmeDRvMFVicV9RSGs0MnZUeVZXYXBnRXJpQ1V1dUhsZGNkN1lIQkJ4NF9WaHVtS3VXQTRoQlZDZnIzRVA3dzZpYjFTNnZkNEI5Z0hZS3NmY0hrY0VjZUpCMk1ZZmNxajV2TDNvTjRkNFE1UEtNTjMzdUpoTkQwelZZWXFMaV9lMkhCLTlOdklQcVVMZ3pmZ2VKbkxaZU1wZDR5ZXB3bnRQMzhwYjVLSTFIZTBjRlUxb091N1djeFBVSG1WTllQRGZEd3U",
+   "t": "Hindustan Copper approves 20-year revenue-sharing pact with Lohum Materials",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546587+00:00"
+  },
+  {
+   "s": "news",
+   "a": "ACKO Drive",
+   "d": "2025-11-11T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcFltRTc2LUdwQXMzc1h5d25pQU9pTXhNVzN3U2ZXMGNJbXdvTGpJd1RuMlVBR1NNcmJZM1hWMXlJNGs3bTJuUVFyLWNxa0dCLWhERTBkcXBBQTJ5OXFodDBTS0ZTaU9NQXlnNnh1MHJtY0F2dElKX2hwZ1BZQjB3OFhFSHkzbEsza0Z4ajFKbGQzNXNuQVVNZmJJX0c3RmJna3hfNDZfaHBYOVplN0pvRHhNbVlGN0VG",
+   "t": "Lohum Opens India's First Integrated Rare Earth Magnet Facility with ₹500 Crore Investment",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546705+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Livemint",
+   "d": "2025-03-07T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSE54OHQ4WUxwSWRDSHJ6eEdSc1RLR0tnUWhvM3lLZG1VLXluWE1wcW5MS09tU1JobnRha011MHc0aGx1MGJ6VmpYZU55SUFDdWxZT3puOTdtSk9zWGZUbWlMRXNzREtueFNmWUVGTVBYSXZmbzVvdnBqNUdWdk5KM1dhNlZaNVZLaHQ3OFhLaEJfaTRUR0paSGpBTktXVkxjN3NDd3o4ZXVRV1dvN0IxUTYwMV81Mk5kT1FR0gHAAUFVX3lxTE03MjBkS0tFMTJNblB1Mk5WOXZudUNRZE5pS296YkNtZVpzNjQwYzlPT0prSm9nLWdkQW8xd09iaElrQ2lDcGhwYzhkRGN6NzRoSDlPM3MwdU12N1ZpWEJyaUNKM1QxNWNwc0o2VXdFcVRoNjUxVWdqbW1iaGdDeUJ3YkRmVUJIbnRIZ2hnNVhYZ3J4S2czdWdiQXlrN0duZ1BTMUFqY2tkaVh4clRQRFpMT2Y4ckJHQzhvMXM3YjNNbg",
+   "t": "Lohum is aiming for IPO in 2027. But before that it wants to raise $200mn",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133362+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Forbes India",
+   "d": "2024-12-16T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPc3Y4eDhLR2pjM3o0VDN6Z284a2ljYk9WREZJUlhUeFpjUVFGbW4ycHNySGtkN0d3Uko4WERwdUZudlRHcE1wNEMtMHZSVGNKV0xJNTdqcmg0SDFjTzAwUG1fWWdjOU9kejdnR1dWRGI5d0hhTmhEN0lMTmtWZHlTRFltWnJHQkZIdS1ETkdZNThwVHBTS05CR2ladkZhYWoyOG5VLWp0LXVMVVlhLTVPcGZST3hLaUtpdmF5SHlDX0VVUdIBxwFBVV95cUxQU3hWTzFNN0dsQ0JGdjFzWnV4SF9kbFFTdUQtTGdtNVItNmUySmM3QUUtTmF3amEtQ3dta3pSUHNJYTB4bGIzSUROXzJvMnJxVVZYNlduMk14X1JEZ3pweXp2SXpEQWkxNlVOMjBvMGk3RnREUXFGYUd6TXpJdkNWaWg2WVZsTFJ2dWt2QS1EN2Y2Zm1ocUsyN2t1NEsxWk5DOXFHTlR2bnh3ZXpoTkt0cEptZDZCSnhVQXl1Y1RfazVmZWtENWxr",
+   "t": "Crucial role of inspection in utilising electric vehicle batteries",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133323+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Saur Energy",
+   "d": "2024-11-14T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFdyWC1KUENueGhkSXM4ekJ4eFBnSkN6czdXclFzMlI2aHFuWlpZVERoZXJ1ODk1bEpGX2drbTNLbVpXY0d1X1lBVjV4djhVMW1ubnpscG1mN2FndFMzQWhYcGlXb0JSeWhodlFMWnlFaXd1d24zejNJdmdBcnFtZHhtNE0yaDRUNDcyY25iaTkzdjFsY2c",
+   "t": "Lohum Inducts Exide Energy's Arun Mittal As CEO",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133313+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Inc42",
+   "d": "2024-03-29T15:33:36+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcWtBdG4yMDIwTzdIcklTRXM4U3ZvLWxBVGJPeEwwZ1l2ZTQ3Ync4ZjlaYjdiZkFKUUdIb095d3ExcGR0Ym00c2FENjdiZFJfaFE",
+   "t": "Lohum Funding 2026 – Total Funding, Rounds & Investors",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133343+00:00"
+  },
+  {
+   "s": "news",
+   "a": "hrtoday.in",
+   "d": "2024-03-06T15:15:13+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3ZyV1lkOTdhMkNYNmFsMm9zMjFIVmRrcFNpR1UwaG5jcFpoM3RXenlMUndjM3lDSkpWLWRua3I0SWJDb1JJWVdqNGw1LTJqNFZkZE10VlVNdlR4eElXV3ptRkxHMXR1aC1sRXJqaHJzcnZibFBTY2wycVZQOVVBWkFPYWVFdDFfVjhWZkhqUWtBOUFhbzFNd2lhay1vYzY3azNCckxuVEdPUQ",
+   "t": "LOHUM Reinforces Leadership Team with Industry Veterans to Propel Clean Energy Mission",
+   "k": "Lohum Cleantech",
+   "fetched_at": "2026-12-04T18:32:34.877738+00:00"
+  },
+  {
+   "s": "news",
+   "a": "The Financial Express",
+   "d": "2024-03-05T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaldpTTgzYWpZMlp5SVNraFc4RThYTzRTS2xtMXNHLTVMUV91REJadDcwMEktOURKVk5OckFzeE9XUmtvNUJGUGw3M0JuVnFQOEJtSDh6YjBCejNvU0pvalIyT2h6Vmk2THVlNWg4Y1lXVjg5anFpWTZXZTN2TXNIbm5GZTVVRGw0c1dfbDNOQld3QjNQTnNkVkxRVWs4UnpTbmhGR3FHcUpJZERJMi1lVGFHUW9faVh0bVJtOVdKQVJMcGfSAcoBQVVfeXFMTWdrczJ0MGdxYnhkanUxTDVneHFJcFFlbFhOZERESG9OZkdlZTVLRGphenhwa0paaUgxUkFKbVpfdE5vUU1PYU5iNFJXN19veDQxbE9hMzZ6WDVQNWo0V2UxM3BlRndLS3dBdWlBX3hTV1BqUms0RHRISnR4d25DNWdQUkoyNnQxdy1RZ0VzMlgtQUVBcW91UFcyZ0tIaWV2LTBBWU1PMThpaEsxZFY0YmQ0T2RVX0pxampjRUM2YXowcC1NcVR2eTBadw",
+   "t": "Lohum strengthens management team with 3 key appointments",
+   "k": "Lohum Cleantech",
+   "fetched_at": "2026-12-04T18:32:34.877827+00:00"
+  },
+  {
+   "s": "news",
+   "a": "The Times of India",
+   "d": "2023-07-12T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeEdubXVTbll1T0FTcEp5QnBWbFVoOEc0c0w0eEpHaGxKcjBvUnZIODFrakQxLWtrdnJqTHBHd1cyNWFWQVBtWjZBUFFQMkxpcHJKY04walZqM0FZZlNyNHF5cTBvQko3RDRULWhKcng4N0hJa0EteEFkWWw1Ukd4SXRRR2M3Nkc0bHB1cVM5MVE0R015a0x0Qnp2a0Mtc3NFdTFKOFZJekNKdjNoT21lakJodGNNa2tBczRmWkRCSXhLMzJpVkFacUtXWkRMX1V0OGZNcFdYY9IB3AFBVV95cUxNVVdQVUZHc0F4U0ZRLVpXN01oWEFzWU9Nd1ZscUNwTV9YLVN1amI3b2hnOHo2U2Ewd0xZRmk3bEtUakd4c1ZYc2xQX1dJTGY3dlhpSUx4TzZuOER6d0FwUXBoeWxmbWI3WFE3cWVXTzdmcXFCVWRNM0ZVOFlNVU84OWxIWHFrcVJDVmNHWWNldC03YW05cV9NemxGYjBEcTZDX3U2Y21hSTlaZDdIVVJGNWwxZEpGd1ZhekhsODMyY0hQblV0Rm9zbDhWMUNxU3VqcEFyVkRxalprelhn",
+   "t": "Lohum partners with Altigreen to recycle EV batteries",
+   "k": "NEETM",
+   "fetched_at": "2026-12-04T18:32:39.186219+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Business Standard",
+   "d": "2023-06-05T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTmJzRUhDREl2Y2tHaE0yeGtoYnJKekMxaXRqNXc0VGRqeWhJV3pQNTBhbTdMRXpGbnhYVy1Xa0k0bmJxVk1YWXhRbFFoa01leXB0dDdHd1ZLRWozVXEydldGOS1Xa1hLUXdlRGUyalJjUXFZZlUxQlNaSmY5dU5nRVFCUnd5Yk5ZNTlZbzVVYlNsdkpnY0Y5TUIzcHFUX0FpWE4xdkwwcDVuQmwwR2E1cE1SWmI1ZG5DODllN2xnTFh0c0I5dmtobVlvaUkxX2FK0gHWAUFVX3lxTFBsN3pNWC10d3hCb3l4cGJ2SE9NQXhMMFVRcjJYcUZ3OUxiMzI0Nmc1WEZFT0NCaEMtMGlES2hScExRX19xRzNqamdRdGhBM1lybHJWT09pLW00c25TVFdzNkxTVFBkVlhfX01yTkFEd0hETHRtTURqNUNHWHpVTDdWR1dGZ2Q5ZkVva19XUHJrUm9WREpISTNSbkx3anZpT0VUMXpMYjZsVGZvcXlocVF5QUpydndRbndHRjQyUlhsbVpvcGlFdkF6V0dZYUVudndyR3JOU2c",
+   "t": "Lohum partners MG Motor India for second-life EV battery solutions",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546817+00:00"
+  },
+  {
+   "s": "news",
+   "a": "The Times of India",
+   "d": "2023-03-10T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZmcwczN1T1hkYm5rLUtaMTFWSmxYUDJLYkl6THlLZ3hLSTZpR0UxVFNJN1hOZjFGd1dZRXQ1MHhOQ3c5Y21FYlhlT3dYRmpxRVZsYU9sMVZEVjJEZklnR2FBUWt2NlNiQ3JpZ1NXM0dJYzh4NVpBZ3NtZVNDMU5scDQ5V0ZGeHR1THhpWEpKQlZZUUZSQmxYQWZFTjVLRkdsMy1fTVQ1dVZRbkd3NmFvZ1AyRjFPOVBjRXVZQ19xcFRSVGFtV1J5NE4yeHZlRXZfdHlFSzlJRzYyakhLZlQ1TVl0RU82TExrSUMyUlNRSjlEYWRrdmZaU0hzZGRLU0lH0gGGAkFVX3lxTE83X21pUk0taDg1ZWdTY0pONktzeUVUeC1VQ0YxWlhyYTNkN0NhTVNRUmVYSXg4dmE1LW1xVlFPcWdxUHV5dExrWGUwelpKTmZ3OFBHSnJ3Ry1jUEpxWHd2bUdnei13QlZINTZ6ZEFtQll1MDhUWEpaMVhzWUZiOV9iUFF3R1JSMDFRR3dmalFYbC1URWotX0Jvd3R6ZGtDYUtQYlpTVlZPdk1laGdKNmRoV0dSeFZrMVEzbEVlZzJGcC1vYUFJUmR1OElIdi1wdGZuSEtWWF9BWXp3MkpTUEhrLW5TTVQ2Nm9yNU4wSzFQcUNiYlhjNXg4aGFLYkUtOHBGb2w2Z0E",
+   "t": "India can become a global lithium supply chain leader without even producing it: Lohum",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133333+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Saur Energy",
+   "d": "2023-03-01T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVVnbFk4N3l1S205cjlSUDRFa0pPNkQ4UUtaZEk3emJoNDVUckt1akJDWThfQjZrXy1od1ZYWHlwSENwdDN5M0kyVEc1ZUx0b2lRNG9LOFJ2N1RSWnpIRE5RY1pZelRmSTJuU25pVk1uRTlWX1BpODRRNFp1N0dDeVR6OWhsYkd6RU5tN3Fqd01jMDlONDU5WWhpVnBYOWMybVZTOXVJOTZDcU1mbk5wM2FuR2hYckRjUWpMU21tOTV0R1hhWC1XaDc0Rll4aUwzU0tvaXVhYjc",
+   "t": "\"There is no scheme for ore-refining, converting them into cathode materials\" Rajat Verma, CEO & Founder, Lohum",
+   "k": "Lohum Cleantech",
+   "fetched_at": "2026-12-04T18:32:34.877710+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Mobility Outlook",
+   "d": "2022-12-03T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTC1BeEZRVWs5WlFFX1F3TE81VlhrSndVUHZMeWZ2TUVvc2pCQkh4WTNGanVlTVhvNUNEcmRNMGtxdnhEUlVTbzNFci15QkRWczFkU2NaZnpUY2tkang1Y3FUdFJNbktkZElOUU82N1A1cXM0aXo5Tm84WXVmclpwMFBaY1UwejRRcHpwX25yUQ",
+   "t": "Lohum To Expand Operations in India, Overseas",
+   "k": "Lohum",
+   "fetched_at": "2026-12-04T18:32:32.546866+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Powerline Magazine",
+   "d": "2022-02-07T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MaHBYZHVwUEp4YlVZZ0dmR1F0ekxWekdsak5PVVJpVF9ZSVB4TDBPUmVub1pMLXZnWFdtMGk0UlA1VmpoMk1jT1h5WnVmSzFkQUNIdUh5MjhIUW9J",
+   "t": "Rajat Verma: Co-Founder and CEO, Lohum Cleantech",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133246+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Forbes India",
+   "d": "2021-11-16T08:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjJsOHoyN3dDVWNJZ1NpTFcyUUNXOFpfNTR0TElVQWxZTy1FMTFmT0w5M291SE9HOUhneFl5SlVwdDgzMmJ1WnkxLXJEcW5PSlBOZlhOVEpqWUZqZ1NZQlROQW14LWlJZHVMM1daSU9hUl9kcXJWRjVvYk1KLXY0YlVYQy1vWFBTYWdaZ1M3Z0FfYi1yMjF4bEpQZ01salk",
+   "t": "Electric vehicle: Lohum Cleantech: Recycling EV batteries",
+   "k": "Lohum Cleantech",
+   "fetched_at": "2026-12-04T18:32:34.877656+00:00"
+  },
+  {
+   "s": "news",
+   "a": "Saur Energy",
+   "d": "2020-07-01T07:00:00+00:00",
+   "likes": null,
+   "reposts": null,
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaldoMWxabUhKaGNHNW82MDlrbHIyeDc1N0ZQS1pIb2twWUlPQmhvaV9zd1dwbEVSaHZtSFBtbHdmRjJUWG4wWm52Y2ZMajFYU3ZDbzEwdU9Jc24xcGNWbEkzdXQwUmFUcXFQUW02dng5OWNwekxZcEFOcmE3bFdVb3JZZ0J0d1Vfbk9KaUxfYnlabGZKOXZQN3F1RVFldTJ2M2VNT1BJRE9qbk12X2FLYQ",
+   "t": "Let’s Make India The Recycling Hub Of The World: Rajat Verma",
+   "k": "Rajat Verma Lohum",
+   "fetched_at": "2026-12-04T18:32:37.133292+00:00"
+  }
+ ]
+}

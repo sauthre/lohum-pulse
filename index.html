@@ -1,5 +1,4 @@
 <!doctype html>
-<!-- deploy-path-probe 2026-12-04 -->
 <html lang="en">
 <head>
 <meta charset="utf-8" />
@@ -258,7 +257,7 @@
       <p class="why">Share of all 218 mentions, by where they were found.</p>
       <div id="donut" style="display:flex;justify-content:center;padding:6px 0 2px"></div>
       <div class="legend" id="donut-legend"></div>
-      <p class="src-note">Source: prototype database, snapshot 15 Nov 2026.</p>
+      <p class="src-note" id="snapshot-note">Source: prototype database, snapshot 15 Nov 2026.</p>
     </div>
     <div class="card panel">
       <h3>Engagement by source</h3>
@@ -301,7 +300,7 @@
 
   <div class="sec-head">
     <h2>Latest mentions</h2>
-    <p>The newest items Pulse picked up — the same stream the Notifications tab turns into alerts. <button class="goto-btn" data-goto="all" style="margin-left:8px">Browse all 218 mentions →</button></p>
+    <p>The newest items Pulse picked up — the same stream the Notifications tab turns into alerts. <button class="goto-btn" id="browse-all-btn" data-goto="all" style="margin-left:8px">Browse all 218 mentions →</button></p>
   </div>
   <div class="card" id="latest-feed"></div>
 </section>
@@ -310,8 +309,8 @@
 <!-- ================= ALL MENTIONS ================= -->
 <section class="page" id="page-all">
   <div class="sec-head" style="margin-top:8px">
-    <h2>All 218 mentions</h2>
-    <p>Every row in the prototype database — nothing held back. Search the text or author, filter by source, and page through the full list. Counts: <strong>News 86 · Search 68 · X 45 · LinkedIn 19</strong>.</p>
+    <h2 id="all-h">All 218 mentions</h2>
+    <p>Every row in the prototype database — nothing held back. Search the text or author, filter by source, and page through the full list. Counts: <strong id="all-counts">News 86 · Search 68 · X 45 · LinkedIn 19</strong>.</p>
   </div>
 
   <div class="card am-controls">
@@ -356,9 +355,14 @@
     <h3>Fetch new mentions — one button, quota-safe</h3>
     <p style="margin:8px 0 0;color:var(--ink2);max-width:760px">Fetching is <strong>manual only, never automatic</strong> — that is deliberate. The free API quotas below are small, so nothing polls in the background and no credit is ever spent without a click. One full fetch costs <strong>9 credits total</strong> and the remaining quota is always shown <em>before</em> you spend it.</p>
     <div class="grid quota-grid">
-      <div class="card quota"><div class="q-name">Sorsa — X data</div><div class="q-left">~95 <span style="font-size:14px;color:var(--ink2)">/ 100 left</span></div><div class="q-sub">2 credits per fetch</div><div class="qbar"><i style="width:95%"></i></div></div>
-      <div class="card quota"><div class="q-name">EnvoAPI — LinkedIn data</div><div class="q-left">~93 <span style="font-size:14px;color:var(--ink2)">/ 100 left</span></div><div class="q-sub">2 credits per fetch</div><div class="qbar"><i style="width:93%"></i></div></div>
-      <div class="card quota"><div class="q-name">SearchAPI.io — Google search</div><div class="q-left">83 <span style="font-size:14px;color:var(--ink2)">/ 100 left this month</span></div><div class="q-sub">5 credits per fetch · ≈16 fetches left</div><div class="qbar"><i style="width:83%"></i></div></div>
+      <div class="card quota"><div class="q-name">Sorsa — X data</div><div class="q-left" id="q-sorsa">~95 <span style="font-size:14px;color:var(--ink2)">/ 100 left</span></div><div class="q-sub">2 credits per fetch</div><div class="qbar"><i id="qbar-sorsa" style="width:95%"></i></div></div>
+      <div class="card quota"><div class="q-name">EnvoAPI — LinkedIn data</div><div class="q-left" id="q-envo">~93 <span style="font-size:14px;color:var(--ink2)">/ 100 left</span></div><div class="q-sub">2 credits per fetch</div><div class="qbar"><i id="qbar-envo" style="width:93%"></i></div></div>
+      <div class="card quota"><div class="q-name">SearchAPI.io — Google search</div><div class="q-left" id="q-search">83 <span style="font-size:14px;color:var(--ink2)">/ 100 left this month</span></div><div class="q-sub" id="q-search-sub">5 credits per fetch · ≈16 fetches left</div><div class="qbar"><i id="qbar-search" style="width:83%"></i></div></div>
+    </div>
+    <div style="margin-top:16px">
+      <label for="fetch-pw" style="display:block;font-weight:600;font-size:14.5px;margin-bottom:6px">Fetch password</label>
+      <input id="fetch-pw" type="password" autocomplete="off" placeholder="Password daalein" style="width:100%;max-width:340px;padding:12px 14px;border:1px solid var(--line-strong);border-radius:10px;font:500 15px Inter,sans-serif;background:var(--surface);color:var(--ink)">
+      <p class="src-note" style="margin-top:8px">Password sirf is fetch ke liye bheja jata hai — browser mein save nahi hota. Galat password par koi credit kharch nahi hota.</p>
     </div>
     <button class="fetch-btn" id="fetch-btn">Fetch latest mentions · costs 9 credits</button>
     <div class="fetch-result" id="fetch-result" role="status"></div>
@@ -718,6 +722,7 @@
     {s:"x",a:"NikkeiAsia",d:"2026-11-10T03:32:03+00:00",likes:127,reposts:21,url:"",t:"Interview: India's Lohum targets EV batteries after opening Zimbabwe lithium mine — company aiming for 30,000 t…"},
     {s:"x",a:"pk00202500",d:"2026-11-10T09:51:43+00:00",likes:159,reposts:8,url:"",t:":) we need more babu backed companies like lohum is"}
   ];
+  var TOTAL_N=218; /* live total: base snapshot (218) + fetched-since */
   var TOP=[
     {s:"linkedin",a:"Startupro.in",likes:1967,reposts:50,url:"https://www.linkedin.com/posts/startupro-in_lohum-rareearth-minerals-activity-7462011615874486272-0_It",t:"As global tensions and supply chain disruptions raise concerns around critical minerals, Indian startup Lohum is working to reduce the country's dependence on China for rare earths and battery materials…"},
     {s:"linkedin",a:"Startupro.in",likes:1619,reposts:30,url:"https://www.linkedin.com/posts/startupro-in_lohum-chineseimports-rareearth-activity-7490720465901158400-vsEC",t:"Founded in 2018, LOHUM is building a circular ecosystem to recover critical minerals and battery materials from used batteries and e-waste, helping reduce India's dependence on China…"},
@@ -747,8 +752,9 @@
 
   /* alerts: first 6 flagged new */
   var stream=document.getElementById("alert-stream");
-  function renderAlerts(){
-    stream.innerHTML=MENTIONS.map(function(m,i){return mentionHTML(m,i<6)}).join("");
+  function renderAlerts(newCount){
+    var n=(typeof newCount==="number")?newCount:6;
+    stream.innerHTML=MENTIONS.map(function(m,i){return mentionHTML(m,i<n)}).join("");
     stream.querySelectorAll(".notif").forEach(function(el){
       el.addEventListener("click",function(){el.classList.add("seen");updateUnseen()});
     });
@@ -765,22 +771,163 @@
   });
 
   /* ---------- fetch button (manual, quota-first) ---------- */
+  /* ---------- live data (Netlify Functions) ----------
+     The page ships with the 15 Nov 2026 snapshot baked in. On load it
+     tries ONE read (GET /.netlify/functions/data, zero credits) to pull
+     mentions fetched since the snapshot and merge them in. If the
+     functions are not deployed yet, the baked-in snapshot stays.
+     The Fetch button below POSTs to /.netlify/functions/fetch, one
+     source group per call; the password is checked server-side. No
+     timers, no auto-polling — everything here is manual. */
+  function toMention(r){
+    return {s:r.s,a:r.a,d:r.d,likes:(r.likes!=null?r.likes:null),reposts:(r.reposts!=null?r.reposts:null),url:r.url,t:r.t};
+  }
+  function toCompact(r){
+    return {s:r.s,a:r.a,d:r.d,t:r.t,u:r.url,l:(r.likes!=null?r.likes:null),r:(r.reposts!=null?r.reposts:null),k:r.k||"Lohum"};
+  }
+  function sourceCounts(){
+    var c={news:0,search:0,x:0,linkedin:0};
+    ALL.forEach(function(m){ if(c[m.s]!=null) c[m.s]++; });
+    return c;
+  }
+  function updateQuotaPanel(data){
+    if(!data || !data.quota) return;
+    var q=data.quota;
+    function setQ(id,barId,rem,total,suffix){
+      var el=document.getElementById(id);
+      if(el) el.innerHTML=String(rem)+' <span style="font-size:14px;color:var(--ink2)">/ '+total+' left'+(suffix||'')+'</span>';
+      var bar=document.getElementById(barId);
+      if(bar) bar.style.width=Math.max(0,Math.min(100,Math.round(rem/total*100)))+'%';
+    }
+    if(q.sorsa) setQ("q-sorsa","qbar-sorsa",q.sorsa.remaining,q.sorsa.total);
+    if(q.envoapi) setQ("q-envo","qbar-envo",q.envoapi.remaining,q.envoapi.total);
+    if(q.searchapi){
+      setQ("q-search","qbar-search",q.searchapi.remaining,q.searchapi.total," this month");
+      var sub=document.getElementById("q-search-sub");
+      if(sub) sub.textContent="5 credits per fetch · ≈"+Math.floor(q.searchapi.remaining/5)+" fetches left";
+    }
+    var lf=document.getElementById("last-fetch");
+    if(lf && data.lastFetch) lf.textContent="Last fetch: "+data.lastFetch+" (total "+TOTAL_N+").";
+    var btn=document.getElementById("fetch-btn");
+    if(btn && q.sorsa){
+      var maxCost=9-((q.sorsa.remaining||0)===0?2:0);
+      btn.textContent="Fetch latest mentions · costs up to "+maxCost+" credits";
+    }
+  }
+  function refreshKPIs(){
+    var nums=document.querySelectorAll(".kpi .num");
+    var withEng=0,likes=0,reposts=0,withDate=0;
+    ALL.forEach(function(m){
+      if(m.l!=null){ withEng++; likes+=Number(m.l)||0; reposts+=Number(m.r)||0; }
+      if(m.d) withDate++;
+    });
+    if(nums[0]) nums[0].textContent=TOTAL_N;
+    if(nums[2]) nums[2].textContent=withEng;
+    if(nums[3]) nums[3].textContent=withDate;
+    var subs=document.querySelectorAll(".kpi .sub");
+    if(subs[2]) subs[2].textContent=likes.toLocaleString("en-IN")+" likes + "+reposts.toLocaleString("en-IN")+" reposts counted so far";
+  }
+  function refreshHeadings(){
+    var h=document.getElementById("all-h");
+    if(h) h.textContent="All "+TOTAL_N+" mentions";
+    var c=sourceCounts();
+    var cc=document.getElementById("all-counts");
+    if(cc) cc.textContent="News "+c.news+" · Search "+c.search+" · X "+c.x+" · LinkedIn "+c.linkedin;
+    var b=document.getElementById("browse-all-btn");
+    if(b) b.textContent="Browse all "+TOTAL_N+" mentions →";
+    var q=document.getElementById("am-q");
+    if(q) q.placeholder="Search all "+TOTAL_N+" mentions — try “Zimbabwe”, “Nobel”, “IPO”, an author name…";
+  }
+  function mergeLiveData(data){
+    if(!data) return;
+    updateQuotaPanel(data);
+    var fresh=data.mentions||[];
+    if(!fresh.length) return;
+    var seen={};
+    ALL.forEach(function(m){ seen[m.u||""]=1; });
+    var newM=[],newA=[];
+    fresh.forEach(function(r){
+      if(!r.url || seen[r.url]) return;
+      seen[r.url]=1;
+      newM.push(toMention(r));
+      newA.push(toCompact(r));
+    });
+    if(!newM.length) return;
+    MENTIONS=newM.concat(MENTIONS);
+    ALL=newA.concat(ALL);
+    TOTAL_N=ALL.length;
+    TOP=ALL.slice().sort(function(a,b){return ((b.l||0)+(b.r||0))-((a.l||0)+(a.r||0));}).slice(0,8).map(toMention);
+    document.getElementById("top-posts").innerHTML=TOP.map(function(m){return mentionHTML(m,false)}).join("");
+    document.getElementById("latest-feed").innerHTML=MENTIONS.slice(0,8).map(function(m){return mentionHTML(m,false)}).join("");
+    renderAlerts(newM.length);
+    refreshKPIs();
+    var sc=sourceCounts();
+    SRC[0][1]=sc.news; SRC[1][1]=sc.search; SRC[2][1]=sc.x; SRC[3][1]=sc.linkedin;
+    renderDonut();
+    refreshHeadings();
+    amRender();
+    var note=document.getElementById("snapshot-note");
+    if(note) note.textContent="Source: prototype database, snapshot 15 Nov 2026, plus "+newM.length+" fetched since — the analytics below are still the 15 Nov computation.";
+  }
+  function loadLiveData(){
+    fetch("/.netlify/functions/data").then(function(r){
+      if(!r.ok) throw new Error("HTTP "+r.status);
+      return r.json();
+    }).then(function(data){ mergeLiveData(data); }).catch(function(){ /* backend not deployed yet — baked-in snapshot stays */ });
+  }
+
   var btn=document.getElementById("fetch-btn"), res=document.getElementById("fetch-result");
+  var pwInput=document.getElementById("fetch-pw");
+  function postFetchGroup(source,password){
+    return fetch("/.netlify/functions/fetch",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({password:password,source:source})}).then(function(r){
+      return r.json().then(function(j){ return {status:r.status,body:j}; });
+    });
+  }
   btn.addEventListener("click",function(){
-    btn.disabled=true; btn.textContent="Checking quota first…";
-    setTimeout(function(){
+    var password=pwInput.value||"";
+    if(!password){
       res.className="fetch-result show";
-      res.innerHTML="<strong>Quota check passed</strong> — Sorsa ~95 left, EnvoAPI ~93 left, SearchAPI.io 83 left; this fetch would cost 9 credits total.<br><br>"
-        +"In the live prototype, this button runs the collector (<span class='mono'>run.py</span>) on the listener machine and new mentions land here as alerts. <strong>This presentation page is a fixed snapshot of the database as of 15 Nov 2026, 20:35 IST</strong>, so no credits were spent and no live fetch was made from this page. The 218 mentions above are the real collected data.";
-      btn.disabled=false; btn.textContent="Fetch latest mentions · costs 9 credits";
-      document.getElementById("last-fetch").textContent="Last fetch: 15 Nov 2026, ~20:04 IST (total 218). Quota re-checked in this session just now — no credits spent from this page.";
-    },700);
+      res.innerHTML="<strong>Password daalein</strong> — fetch ke liye password zaroori hai.";
+      return;
+    }
+    btn.disabled=true; pwInput.disabled=true;
+    var lines=[], totalStored=0, totalSpent=0;
+    function show(){ res.className="fetch-result show"; res.innerHTML=lines.join("<br><br>"); }
+    var groups=["news","search","linkedin","x"];
+    var chain=Promise.resolve();
+    groups.forEach(function(g){
+      chain=chain.then(function(){
+        btn.textContent="Fetching "+g+"…";
+        return postFetchGroup(g,password).then(function(out){
+          var b=out.body||{};
+          if(out.status===401){
+            lines.push("<strong>Galat password</strong> — fetch nahi hua, koi credit kharch nahi hua.");
+            throw new Error("auth");
+          }
+          if(out.status===402){ lines.push("<strong>"+g+": quota kam hai.</strong> "+esc(b.error||"")); return; }
+          if(!b.ok){ lines.push("<strong>"+g+": "+esc(b.status||"failed")+".</strong> "+esc(b.detail||b.error||"")); return; }
+          totalStored+=b.stored||0; totalSpent+=b.spent||0;
+          lines.push("<strong>"+g+": "+(b.stored||0)+" new</strong> ("+esc(b.detail||"")+")");
+        }).catch(function(e){
+          if(e && e.message==="auth") throw e;
+          lines.push("<strong>"+g+": fetch failed.</strong> "+esc(e && e.message?e.message:""));
+        });
+      });
+    });
+    chain.then(function(){
+      lines.push("<strong>Total: "+totalStored+" new mentions</strong> · "+totalSpent+" credits spent.");
+      show();
+      return fetch("/.netlify/functions/data").then(function(r){ return r.json(); }).then(function(data){ mergeLiveData(data); }).catch(function(){});
+    }).catch(function(e){ show(); }).then(function(){
+      btn.disabled=false; pwInput.disabled=false; pwInput.value="";
+      if(btn.textContent.indexOf("Fetching")===0) btn.textContent="Fetch latest mentions · costs up to 9 credits";
+    });
   });
 
   /* ---------- donut (source split) ---------- */
   var SRC=[["News",86,"#0E7A5F"],["Search",68,"#94A3B8"],["X",45,"#111827"],["LinkedIn",19,"#334155"]];
-  (function(){
-    var total=218,cx=110,cy=110,r=86,ri=54,a0=-Math.PI/2,paths="",legend="";
+  function renderDonut(){
+    var total=TOTAL_N,cx=110,cy=110,r=86,ri=54,a0=-Math.PI/2,paths="",legend="";
     SRC.forEach(function(s){
       var frac=s[1]/total,a1=a0+frac*Math.PI*2;
       var x0=cx+r*Math.cos(a0),y0=cy+r*Math.sin(a0),x1=cx+r*Math.cos(a1),y1=cy+r*Math.sin(a1);
@@ -790,9 +937,10 @@
       legend+='<span><i class="sw" style="background:'+s[2]+'"></i>'+s[0]+' — <b>'+s[1]+'</b> ('+Math.round(frac*100)+'%)</span>';
       a0=a1;
     });
-    document.getElementById("donut").innerHTML='<svg width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Mentions by source: News 86, Search 68, X 45, LinkedIn 19">'+paths+'<text x="110" y="104" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="600" fill="var(--ink)">218</text><text x="110" y="128" text-anchor="middle" font-size="12.5" fill="var(--ink2)">mentions</text></svg>';
+    document.getElementById("donut").innerHTML='<svg width="220" height="220" viewBox="0 0 220 220" role="img" aria-label="Mentions by source: '+SRC.map(function(s){return s[0]+" "+s[1]}).join(", ")+'">'+paths+'<text x="110" y="104" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="600" fill="var(--ink)">'+total+'</text><text x="110" y="128" text-anchor="middle" font-size="12.5" fill="var(--ink2)">mentions</text></svg>';
     document.getElementById("donut-legend").innerHTML=legend;
-  })();
+  }
+  renderDonut();
 
   /* ---------- timeline bars ---------- */
   var DAYS=[["27 Oct",5],["28 Oct",2],["29 Oct",4],["31 Oct",2],["2 Nov",1],["3 Nov",2],["4 Nov",4],["5 Nov",3],["6 Nov",2],["7 Nov",2],["8 Nov",2],["10 Nov",5],["11 Nov",3]];
@@ -866,7 +1014,7 @@
     if(amState.page>pages) amState.page=pages;
     var from=(amState.page-1)*amState.per, slice=rows.slice(from,from+amState.per);
     amList.innerHTML=slice.length?slice.map(amHTML).join(""):'<div class="am-empty">No mentions match that search. Try a shorter word, or clear the source filter.</div>';
-    amCount.innerHTML="Showing <b>"+(slice.length?from+1:0)+"\u2013"+(from+slice.length)+"</b> of <b>"+rows.length+"</b> mentions"+(rows.length!==218?" (filtered from 218)":"");
+    amCount.innerHTML="Showing <b>"+(slice.length?from+1:0)+"\u2013"+(from+slice.length)+"</b> of <b>"+rows.length+"</b> mentions"+(rows.length!==TOTAL_N?" (filtered from "+TOTAL_N+")":"");
     amPinfo.textContent="Page "+amState.page+" of "+pages;
     amPrev.disabled=amState.page<=1;
     amNext.disabled=amState.page>=pages;
@@ -883,6 +1031,7 @@
   amPrev.addEventListener("click",function(){if(amState.page>1){amState.page--;amRender();document.getElementById("page-all").scrollIntoView()}});
   amNext.addEventListener("click",function(){amState.page++;amRender();document.getElementById("page-all").scrollIntoView()});
   amRender();
+  loadLiveData(); /* one stored-data read on load (zero credits); no polling */
 })();
 </script>
 </body>

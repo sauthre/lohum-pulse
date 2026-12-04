@@ -1,0 +1,4 @@
+[build]
+  # Static site: index.html is served from the repo root (unchanged).
+  publish = "."
+  functions = "netlify/functions"
