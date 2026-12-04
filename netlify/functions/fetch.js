@@ -491,7 +491,7 @@ exports.handler = async (event) => {
 
   let state;
   try {
-    state = await getState();
+    state = await getState(event);
   } catch (e) {
     return resp(500, { error: 'Could not load stored state: ' + e.message });
   }
@@ -521,7 +521,7 @@ exports.handler = async (event) => {
   } catch (e) {
     if (e.quotaExhausted) {
       if (state.quota.sorsa) state.quota.sorsa.remaining = 0;
-      try { await saveState(state); } catch (ignored) {}
+      try { await saveState(state, event); } catch (ignored) {}
       return resp(200, {
         ok: false,
         source,
@@ -593,7 +593,7 @@ exports.handler = async (event) => {
   state.lastFetch = istNow();
   state.lastFetchISO = nowIso;
   try {
-    await saveState(state);
+    await saveState(state, event);
   } catch (e) {
     return resp(500, { error: 'Fetched, but could not save results: ' + e.message });
   }

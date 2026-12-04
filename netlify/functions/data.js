@@ -17,11 +17,12 @@ function resp(status, obj) {
   };
 }
 
-exports.handler = async () => {
+exports.handler = async (event) => {
   let state;
   let degraded = false;
+  let storeError = '';
   try {
-    state = await getState();
+    state = await getState(event);
   } catch (e) {
     // Store unreachable (e.g. Blobs misconfigured): serve the seed so the
     // page still shows the fetched-since-snapshot mentions instead of
@@ -29,6 +30,7 @@ exports.handler = async () => {
     // fallback there.
     state = JSON.parse(JSON.stringify(SEED));
     degraded = true;
+    storeError = e && e.message ? String(e.message) : String(e);
   }
   return resp(200, {
     mentions: state.mentions || [],
@@ -38,5 +40,6 @@ exports.handler = async () => {
     baseTotal: state.baseTotal || 218,
     fetchedTotal: (state.mentions || []).length,
     degraded,
+    storeError,
   });
 };

@@ -35,7 +35,7 @@ function clone(o) {
   return JSON.parse(JSON.stringify(o));
 }
 
-async function getState() {
+async function getState(event) {
   const FILE_STORE = fileStore();
   if (FILE_STORE) {
     try {
@@ -49,6 +49,13 @@ async function getState() {
   if (!blobsApi) {
     throw new Error('No blob store available (not on Netlify, no LOHUM_STORE_FILE). @netlify/blobs could not be loaded: ' + (blobsRequireError || 'unknown'));
   }
+  // Lambda compatibility mode (exports.handler): the Blobs environment is
+  // NOT configured automatically — connectLambda(event) must run first,
+  // immediately before getStore (per @netlify/blobs README). Without it,
+  // getStore throws "environment has not been configured".
+  if (event && typeof blobsApi.connectLambda === 'function') {
+    blobsApi.connectLambda(event);
+  }
   const store = blobsApi.getStore('lohum-pulse');
   const raw = await store.get('state.json', { type: 'json' });
   if (!raw) {
@@ -59,7 +66,7 @@ async function getState() {
   return raw;
 }
 
-async function saveState(state) {
+async function saveState(state, event) {
   const FILE_STORE = fileStore();
   if (FILE_STORE) {
     fs.writeFileSync(FILE_STORE, JSON.stringify(state));
@@ -67,6 +74,9 @@ async function saveState(state) {
   }
   if (!blobsApi) {
     throw new Error('No blob store available (not on Netlify, no LOHUM_STORE_FILE). @netlify/blobs could not be loaded: ' + (blobsRequireError || 'unknown'));
+  }
+  if (event && typeof blobsApi.connectLambda === 'function') {
+    blobsApi.connectLambda(event);
   }
   const store = blobsApi.getStore('lohum-pulse');
   await store.setJSON('state.json', state);
